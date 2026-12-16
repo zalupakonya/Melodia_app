@@ -7,6 +7,7 @@
 
 ### Что работает:
 - обложки (к сожалению иногда подтягивает какую то глупость, а иногда ничего не подтягивает)
+- нажатие на обложку = тишина
 - имя исполнителя
 - название композиции
 - темная и светлая тема простым переключением
@@ -27,14 +28,14 @@
 **А так приятного прослушивания :)**
 
 ---
+<img width="250" height="517" alt="image" src="https://github.com/user-attachments/assets/9d67a90a-ab50-4dcc-8f0d-bfe4fcd28f5c" />
+<img width="694" height="537" alt="image" src="https://github.com/user-attachments/assets/b6e5e7ec-0e5d-48e4-b06f-38f35a9e44ab" />
+<img width="530" height="517" alt="image" src="https://github.com/user-attachments/assets/bea18083-ed27-412e-9101-81f55c81328e" />
+<img width="250" height="517" alt="image" src="https://github.com/user-attachments/assets/71cfe2b7-e28c-4999-a072-958232a7d2b2" />
 
-<p align="center">
-  <img width="250" alt="image" src="https://github.com/user-attachments/assets/5a8e9e1b-6a86-4d7d-8976-45d2c9286496" />
-  <img width="250" alt="image" src="https://github.com/user-attachments/assets/fbe73a64-b7d6-4dce-91b1-98bf803dd489" />
-  <img width="250" alt="image" src="https://github.com/user-attachments/assets/671b7af6-e8a7-4d45-98a5-8ada47c7b018" />
-  <img width="694" alt="image" src="https://github.com/user-attachments/assets/e967c527-663c-45fb-815c-c0cd2891751e" />
-  <img width="694" alt="image" src="https://github.com/user-attachments/assets/64ea4cfc-b1e3-4f7a-a40f-2dae7ad7c20d" />
-</p>
+
+
+
 
 ---
 
